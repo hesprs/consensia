@@ -1,0 +1,8 @@
+node_modules
+bun.lock
+packages
+package.json
+tsconfig.json
+bunfig.toml
+.oxlintrc.json
+PLAN.md
